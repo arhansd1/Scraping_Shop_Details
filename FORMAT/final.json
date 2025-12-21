@@ -1,0 +1,1199 @@
+[
+  {
+    "rank": 25,
+    "college_name": "IMS Ghaziabad (University Courses Campus), Ghaziabad",
+    "Director / Principal": {
+      "name": "Vinay Ambulkar",
+      "phone": null,
+      "email": null,
+      "linkedin": null
+    },
+    "Vice Chancellor": {
+      "name": "Prof. Dr. Jaskiran Kaur",
+      "phone": "9808272877",
+      "email": "drjaskiranraghav@gmail.com",
+      "linkedin": null
+    },
+    "Training Placement Officer": {
+      "name": "Paritosh Garg",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/paritosh-garg-09b58758"
+    }
+  },
+  {
+    "rank": 26,
+    "college_name": "AIMS Institutes, Bangalore",
+    "Director / Principal": {
+      "name": "B. M. Rama Murthy",
+      "phone": null,
+      "email": null,
+      "linkedin": null
+    },
+    "Vice Chancellor": null,
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 27,
+    "college_name": "St Aloysius (Deemed To Be University), Mangalore",
+    "Director / Principal": null,
+    "Vice Chancellor": {
+      "name": "Praveen Martis, SJ",
+      "phone": "+91-9901483231",
+      "email": "praveenmartis@gmail.com",
+      "linkedin": "https://in.linkedin.com/in/rev-dr-praveen-martis-85b57424a"
+    },
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 28,
+    "college_name": "DG Vaishnav College - [DDGDVC], Chennai",
+    "Director / Principal": null,
+    "Vice Chancellor": null,
+    "Training Placement Officer": {
+      "name": "BalaMuraliKrishnan Muthusamy",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/balamuralikrishnan-muthusamy-aaa0b5135"
+    }
+  },
+  {
+    "rank": 29,
+    "college_name": "University of Allahabad - [AU], Allahabad",
+    "Director / Principal": {
+      "name": "Prof. Neelam Yadav",
+      "phone": null,
+      "email": null,
+      "linkedin": null
+    },
+    "Vice Chancellor": {
+      "name": "Prof Sangita Srivastava",
+      "phone": null,
+      "email": null,
+      "linkedin": null
+    },
+    "Training Placement Officer": {
+      "name": "Mr. Shaswat",
+      "phone": null,
+      "email": null,
+      "linkedin": null
+    }
+  },
+  {
+    "rank": 30,
+    "college_name": "Institute of Management Studies - [IMS], Noida",
+    "Director / Principal": null,
+    "Vice Chancellor": null,
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 31,
+    "college_name": "GITAM, Visakhapatnam",
+    "Director / Principal": null,
+    "Vice Chancellor": null,
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 32,
+    "college_name": "SS Jain Subodh PG College, Jaipur",
+    "Director / Principal": {
+      "name": "Dr. Vandana Garg",
+      "phone": null,
+      "email": null,
+      "linkedin": null
+    },
+    "Vice Chancellor": null,
+    "Training Placement Officer": {
+      "name": "aperna mal",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/aperna-mal-53446318"
+    }
+  },
+  {
+    "rank": 50,
+    "college_name": "Holy Cross College (Autonomous), Tiruchirappalli",
+    "Director / Principal": {
+      "name": "Dr. Sr. Isabella Rajakumari",
+      "phone": null,
+      "email": "office@hcctrichy.ac.in",
+      "linkedin": null
+    },
+    "Vice Chancellor": null,
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 51,
+    "college_name": "Gayatri Vidya Parishad College for Degree and PG Courses, School of Engineering, Visakhapatnam",
+    "Director / Principal": null,
+    "Vice Chancellor": null,
+    "Training Placement Officer": {
+      "name": "Dr. D Chandravathi",
+      "phone": "+91-9133256997",
+      "email": "tnpent",
+      "linkedin": null
+    }
+  },
+  {
+    "rank": 52,
+    "college_name": "The Oxford College of Science - [TOCS], Bangalore",
+    "Director / Principal": null,
+    "Vice Chancellor": null,
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 53,
+    "college_name": "The American College, Madurai",
+    "Director / Principal": null,
+    "Vice Chancellor": null,
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 54,
+    "college_name": "Sri Ramakrishna College of Arts and Science - [SRCAS], Coimbatore",
+    "Director / Principal": {
+      "name": "Dr Shivakumar B L",
+      "phone": "+91 - 422 - 2562788",
+      "email": "office@srcas.",
+      "linkedin": "https://in.linkedin.com/in/bl-shivakumar-6b9270237"
+    },
+    "Vice Chancellor": null,
+    "Training Placement Officer": {
+      "name": "Pradeep Nair",
+      "phone": null,
+      "email": "23202042@srcas.ac.in",
+      "linkedin": "https://in.linkedin.com/in/pradeep1510"
+    }
+  },
+  {
+    "rank": 55,
+    "college_name": "Galgotias University - [GU], Greater Noida",
+    "Director / Principal": null,
+    "Vice Chancellor": {
+      "name": "Dr. K. Mallikharjuna Babu",
+      "phone": "0120-4806805",
+      "email": null,
+      "linkedin": null
+    },
+    "Training Placement Officer": {
+      "name": "Nitin Jain",
+      "phone": "+91 98918 04757",
+      "email": "nitinjain@galgotiasuniversity.edu.in",
+      "linkedin": "https://in.linkedin.com/in/nitin-jain-78396811"
+    }
+  },
+  {
+    "rank": 56,
+    "college_name": "SJES College of Management Studies, Bangalore",
+    "Director / Principal": null,
+    "Vice Chancellor": null,
+    "Training Placement Officer": {
+      "name": "Vijay S.",
+      "phone": "9164598916",
+      "email": null,
+      "linkedin": "https://www.linkedin.com/pub/dir/Vijay/S."
+    }
+  },
+  {
+    "rank": 57,
+    "college_name": "IFIM Institutions, Bangalore",
+    "Director / Principal": {
+      "name": "Sridevi V.",
+      "phone": "9686696671",
+      "email": "sridevi.v@ifim.edu",
+      "linkedin": "https://in.linkedin.com/in/sridevi-v-07a08414"
+    },
+    "Vice Chancellor": null,
+    "Training Placement Officer": {
+      "name": "Sowmya Prasad",
+      "phone": null,
+      "email": "sowmya.p@ifim.edu.in",
+      "linkedin": "https://in.linkedin.com/in/sowmyaprasad"
+    }
+  },
+  {
+    "rank": 58,
+    "college_name": "Ness Wadia College of Commerce, Pune",
+    "Director / Principal": null,
+    "Vice Chancellor": null,
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 59,
+    "college_name": "Ethiraj College for Women, Chennai",
+    "Director / Principal": {
+      "name": "Kothai",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/sai-kothai-22619021"
+    },
+    "Vice Chancellor": null,
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 60,
+    "college_name": "Mehr Chand Mahajan Dayanand Anglo Vedic College for Women - [MCM DAV], Chandigarh",
+    "Director / Principal": null,
+    "Vice Chancellor": null,
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 61,
+    "college_name": "University Institute of Computing, Chandigarh University - [UIC], Mohali",
+    "Director / Principal": {
+      "name": "Dr. Manisha Malhotra",
+      "phone": "8146651556",
+      "email": "director.uic@cumail.in",
+      "linkedin": "https://in.linkedin.com/in/dr-manisha-malhotra-77494632"
+    },
+    "Vice Chancellor": null,
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 62,
+    "college_name": "Maharani Lakshmi Ammanni College for Women - [MLACW], Bangalore",
+    "Director / Principal": null,
+    "Vice Chancellor": null,
+    "Training Placement Officer": {
+      "name": "Abhinandan N",
+      "phone": null,
+      "email": "mlacw@mlacw.org",
+      "linkedin": "https://www.linkedin.com/pub/dir/Abhinandan/N"
+    }
+  },
+  {
+    "rank": 63,
+    "college_name": "DAV College - [DAVC], Chandigarh",
+    "Director / Principal": null,
+    "Vice Chancellor": null,
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 64,
+    "college_name": "Vellore Institute of Technology - [VIT University], Vellore",
+    "Director / Principal": null,
+    "Vice Chancellor": {
+      "name": "Dr. V. S. Kanchana Bhaaskaran",
+      "phone": null,
+      "email": "vc@vit.ac.in",
+      "linkedin": "https://in.linkedin.com/in/v-s-kanchana-bhaaskaran-677024a"
+    },
+    "Training Placement Officer": {
+      "name": "Dr. V. Samuel Rajkumar",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/dr-samuel-rajkumar-v-a5974a11"
+    }
+  },
+  {
+    "rank": 65,
+    "college_name": "SRM Institute of Science and Technology - [SRMIST], Chennai",
+    "Director / Principal": null,
+    "Vice Chancellor": {
+      "name": "C. Muthamizhchelvan",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/muthamizhchelvan-chellamuthu-10111a171"
+    },
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 66,
+    "college_name": "Siksha 'O' Anusandhan University - [SOA], Bhubaneswar",
+    "Director / Principal": {
+      "name": "Prof. Kulamani Parida",
+      "phone": "+91",
+      "email": "kulamaniparida@soa.ac.in",
+      "linkedin": "https://in.linkedin.com/in/kulamani-parida-87345a3a"
+    },
+    "Vice Chancellor": {
+      "name": "Prof. Pradipta Kumar Nanda",
+      "phone": "0674-2350826",
+      "email": "vc@soa.ac.in",
+      "linkedin": "https://in.linkedin.com/in/pradipta-kumar-nanda-b751ba25"
+    },
+    "Training Placement Officer": {
+      "name": "Pravas Kumar Rout",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/pravas-kumar-rout-b66b243a"
+    }
+  },
+  {
+    "rank": 67,
+    "college_name": "Chanderprabhu Jain College of Higher Studies & School of Law, New Delhi",
+    "Director / Principal": {
+      "name": "Dr. Jyotsna Sinha",
+      "phone": "9810367131",
+      "email": null,
+      "linkedin": null
+    },
+    "Vice Chancellor": null,
+    "Training Placement Officer": {
+      "name": "Pankaj Sharma",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/pankajsharma-tpo"
+    }
+  },
+  {
+    "rank": 68,
+    "college_name": "K L University - [KLU], Guntur",
+    "Director / Principal": null,
+    "Vice Chancellor": {
+      "name": "Prof. G P S Varma",
+      "phone": "08645 - 350200",
+      "email": null,
+      "linkedin": "https://www.linkedin.com/in/prof-g-p-s-varma-961939112"
+    },
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 69,
+    "college_name": "DAV College, Hoshiarpur",
+    "Director / Principal": {
+      "name": "Prof.(Dr.) Vinay Kumar",
+      "phone": "+8 12 3456897",
+      "email": "davchsp@gmail.com",
+      "linkedin": null
+    },
+    "Vice Chancellor": {
+      "name": "Prof. (Dr.) Renu Vig",
+      "phone": null,
+      "email": null,
+      "linkedin": null
+    },
+    "Training Placement Officer": {
+      "name": "Lt. Aman Bahri",
+      "phone": "9814523841",
+      "email": "placementcell@davchsp.org.in",
+      "linkedin": "https://in.linkedin.com/in/csamanbahri"
+    }
+  },
+  {
+    "rank": 70,
+    "college_name": "GLS Institute of Computer Application, Ahmedabad",
+    "Director / Principal": null,
+    "Vice Chancellor": null,
+    "Training Placement Officer": {
+      "name": "Dr. Maulik Shah",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/dr-maulik-shah-070b7b114"
+    }
+  },
+  {
+    "rank": 71,
+    "college_name": "University of Lucknow - [LU], Lucknow",
+    "Director / Principal": null,
+    "Vice Chancellor": {
+      "name": "Prof. Manuka Khanna",
+      "phone": "0522-2740467",
+      "email": "vc@lkouniv.ac.in",
+      "linkedin": null
+    },
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 72,
+    "college_name": "St. Joseph's College, Tiruchirappalli",
+    "Director / Principal": {
+      "name": "Rev. Dr. S. Mariadoss SJ",
+      "phone": null,
+      "email": "josephslanguagehub@gmail.com",
+      "linkedin": null
+    },
+    "Vice Chancellor": null,
+    "Training Placement Officer": {
+      "name": "Dr. M. Mahendran",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/dr-mahendran-m-006a513a"
+    }
+  },
+  {
+    "rank": 73,
+    "college_name": "Chitkara Institute of Engineering and Technology - [CIET], Patiala",
+    "Director / Principal": null,
+    "Vice Chancellor": {
+      "name": "Dr. Archana Mantri",
+      "phone": null,
+      "email": "archana.mantri@chitkara.edu.in",
+      "linkedin": null
+    },
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 74,
+    "college_name": "DAV College, Jalandhar",
+    "Director / Principal": {
+      "name": "Dr. Rajesh Kumar",
+      "phone": null,
+      "email": "principal@davjalandhar.com",
+      "linkedin": "https://www.linkedin.com/pub/dir/Col+Rajesh/+"
+    },
+    "Vice Chancellor": {
+      "name": "Prof. (Dr) Manoj Kumar",
+      "phone": "0181-2708844",
+      "email": "vc@davuniversity.org",
+      "linkedin": "https://in.linkedin.com/in/dr-manoj-kumar-56183928"
+    },
+    "Training Placement Officer": {
+      "name": "Prof Manav Aggarwal",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/prof-dr-manav-aggarwal-18290885"
+    }
+  },
+  {
+    "rank": 75,
+    "college_name": "MIT College of Management - [MITCOM] Kothrud, Pune",
+    "Director / Principal": null,
+    "Vice Chancellor": null,
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 76,
+    "college_name": "Dr. D.Y. Patil Arts, Science and Commerce College Pimpri, Pune",
+    "Director / Principal": null,
+    "Vice Chancellor": null,
+    "Training Placement Officer": {
+      "name": "Swapnil Deshmukh",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/swapnil-deshmukh-6046b01b1"
+    }
+  },
+  {
+    "rank": 77,
+    "college_name": "IPS Academy, Indore",
+    "Director / Principal": {
+      "name": "Dr. Archana Keerti Choudhary",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/dr-archana-chaudhary-0639941a"
+    },
+    "Vice Chancellor": null,
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 78,
+    "college_name": "Kanya Mahavidyalaya - [KMV], Jalandhar",
+    "Director / Principal": {
+      "name": "Prof. Dr. Atima Sharma Dwivedi",
+      "phone": "0181-2296605, 2296606, 7009969253, 9814406986",
+      "email": "kmvoffice1886@gmail.com",
+      "linkedin": null
+    },
+    "Vice Chancellor": {
+      "name": "Karamjeet Singh",
+      "phone": null,
+      "email": null,
+      "linkedin": null
+    },
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 79,
+    "college_name": "Seshadripuram Institute of Commerce and Management, Bangalore",
+    "Director / Principal": {
+      "name": "Shri Anantharam B. A.",
+      "phone": null,
+      "email": null,
+      "linkedin": null
+    },
+    "Vice Chancellor": null,
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 80,
+    "college_name": "JIMS Engineering Management Technical Campus- [JEMTEC], Greater Noida",
+    "Director / Principal": null,
+    "Vice Chancellor": null,
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 81,
+    "college_name": "Prestige Institute of Management and Research, Dewas",
+    "Director / Principal": {
+      "name": "Prof. Dr. R K Jain",
+      "phone": "9425910111",
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/prof-dr-r-k-jain-95421834"
+    },
+    "Vice Chancellor": null,
+    "Training Placement Officer": {
+      "name": "Ritika Sharma",
+      "phone": null,
+      "email": "vc@svvv.edu.in",
+      "linkedin": "https://in.linkedin.com/in/ritika-sharma-6518b5269"
+    }
+  },
+  {
+    "rank": 82,
+    "college_name": "Acharya Bangalore B-School - [ABBS], Bangalore",
+    "Director / Principal": {
+      "name": "Venkatesha Heggarsu",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/venkatesha-heggarsu-2233a454"
+    },
+    "Vice Chancellor": null,
+    "Training Placement Officer": {
+      "name": "Bijoy Das",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/bijoy-das09"
+    }
+  },
+  {
+    "rank": 83,
+    "college_name": "Sri Ramakrishna College of Arts & Science For Women - [SRCW], Coimbatore",
+    "Director / Principal": {
+      "name": "Dr. Chitra K",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/chitra-k-educational-leader-2b101420"
+    },
+    "Vice Chancellor": null,
+    "Training Placement Officer": {
+      "name": "Pradeep Nair",
+      "phone": "8754754770",
+      "email": "sabithacs@srcw.ac.in",
+      "linkedin": "https://in.linkedin.com/in/pradeep1510"
+    }
+  },
+  {
+    "rank": 84,
+    "college_name": "Kalinga Institute of Industrial Technology - [KIIT], Bhubaneswar",
+    "Director / Principal": {
+      "name": "Dr. Jugajyoti Pathi",
+      "phone": "+91 674 2725990",
+      "email": "jpathi@kims.ac.in",
+      "linkedin": null
+    },
+    "Vice Chancellor": {
+      "name": "Saranjit Singh",
+      "phone": "8114382202",
+      "email": "vicechancellor@kiit.ac.in",
+      "linkedin": "https://in.linkedin.com/in/prof-dr-saranjit-singh-24404825"
+    },
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 85,
+    "college_name": "Guru Nanak College (Autonomous), Chennai",
+    "Director / Principal": {
+      "name": "Mr. Manjit Singh Nayar",
+      "phone": null,
+      "email": null,
+      "linkedin": null
+    },
+    "Vice Chancellor": null,
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 86,
+    "college_name": "Dr. SNS Rajalakshmi College of Arts and Science, Coimbatore",
+    "Director / Principal": {
+      "name": "Dr. Anitha Maniarasan",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/dr-anitha-maniarasan"
+    },
+    "Vice Chancellor": null,
+    "Training Placement Officer": {
+      "name": "Nisha Priya R",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/nishapriya-r"
+    }
+  },
+  {
+    "rank": 87,
+    "college_name": "Chitkara University - [CU], Patiala",
+    "Director / Principal": {
+      "name": "Amit Vashishth",
+      "phone": null,
+      "email": null,
+      "linkedin": null
+    },
+    "Vice Chancellor": {
+      "name": "Sandhir Sharma",
+      "phone": null,
+      "email": "rina.angel@chitkara.edu.in",
+      "linkedin": null
+    },
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 88,
+    "college_name": "M.O.P. Vaishnav College for Women, Chennai",
+    "Director / Principal": {
+      "name": "Dr. Archna Prasad",
+      "phone": "(044)2833 0262",
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/dr-archna-prasad-651738268"
+    },
+    "Vice Chancellor": null,
+    "Training Placement Officer": {
+      "name": "Sakthi Kumaresh",
+      "phone": null,
+      "email": "placement@mopvaishnav.edu.in",
+      "linkedin": "https://in.linkedin.com/in/sakthikumaresh"
+    }
+  },
+  {
+    "rank": 89,
+    "college_name": "Maharaja Agrasen International College - [MAIC], Raipur",
+    "Director / Principal": {
+      "name": "Dr. M.S. Mishra",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/dr-m-s-mishra-b04a00b4"
+    },
+    "Vice Chancellor": null,
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 90,
+    "college_name": "MIT World Peace University - [MIT-WPU], Pune",
+    "Director / Principal": null,
+    "Vice Chancellor": {
+      "name": "Dr. R. M. Chitnis",
+      "phone": null,
+      "email": "mitwpu.edu.in",
+      "linkedin": "https://in.linkedin.com/in/dr-r-m-chitnis-27448520"
+    },
+    "Training Placement Officer": {
+      "name": "Suresh Galave",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/suresh-galave-53baa335"
+    }
+  },
+  {
+    "rank": 91,
+    "college_name": "Parul University, Vadodara",
+    "Director / Principal": {
+      "name": "Dr Geetika Madan Patel",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/dr-geetika-madan-patel-34145262"
+    },
+    "Vice Chancellor": {
+      "name": "Dr. Amit Ganatra",
+      "phone": "9426350639",
+      "email": "provost@paruluniversity.ac.in",
+      "linkedin": "https://in.linkedin.com/in/dr-amit-ganatra"
+    },
+    "Training Placement Officer": {
+      "name": "Riddhi Gill",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/riddhi-gill-603a19150"
+    }
+  },
+  {
+    "rank": 92,
+    "college_name": "Institute of Information Technology & Management - [IITM], New Delhi",
+    "Director / Principal": null,
+    "Vice Chancellor": null,
+    "Training Placement Officer": {
+      "name": "Heena Lal",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/heena-lal-b6181b193"
+    }
+  },
+  {
+    "rank": 93,
+    "college_name": "Sharda University, Greater Noida",
+    "Director / Principal": null,
+    "Vice Chancellor": {
+      "name": "Professor (Dr.) Sibaram Khara",
+      "phone": null,
+      "email": "sibaram.khara@sharda.ac.in",
+      "linkedin": "https://in.linkedin.com/in/prof-sibaram-khara-5b0b3623"
+    },
+    "Training Placement Officer": {
+      "name": "Preeti Rawat",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/preeti-rawat"
+    }
+  },
+  {
+    "rank": 94,
+    "college_name": "Sri Krishna Arts and Science College, Coimbatore",
+    "Director / Principal": null,
+    "Vice Chancellor": null,
+    "Training Placement Officer": {
+      "name": "Vasanth Nirmal Bosco",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/vasanth-nirmal-bosco-0652b184"
+    }
+  },
+  {
+    "rank": 95,
+    "college_name": "BBK DAV College for Women, Amritsar",
+    "Director / Principal": {
+      "name": "Dr. Pushpinder Walia",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://www.linkedin.com/posts/samarth95_bbk-dav-college-for-women-amritsar-in-collaboration-activity-7284070523402076160-pX1Y"
+    },
+    "Vice Chancellor": null,
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 96,
+    "college_name": "Post Graduate Government College for Girls, Chandigarh",
+    "Director / Principal": {
+      "name": "Prof. Dr. Binu Dogra",
+      "phone": null,
+      "email": null,
+      "linkedin": null
+    },
+    "Vice Chancellor": null,
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 97,
+    "college_name": "Vivekananda Institute of Professional Studies - [VIPS], New Delhi",
+    "Director / Principal": {
+      "name": "Prof. Anuradha Jain",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/prof-anuradha-jain-327a9b38"
+    },
+    "Vice Chancellor": null,
+    "Training Placement Officer": {
+      "name": "Vijayta Peters",
+      "phone": "9953475739",
+      "email": "vijayta.peters@vips.edu",
+      "linkedin": "https://in.linkedin.com/in/vijayta-peters-1226a6183"
+    }
+  },
+  {
+    "rank": 98,
+    "college_name": "Bishop Heber College - [BHC], Tiruchirappalli",
+    "Director / Principal": null,
+    "Vice Chancellor": null,
+    "Training Placement Officer": {
+      "name": "Dr Anita Raja",
+      "phone": null,
+      "email": "heberplacement@bhc.edu.in",
+      "linkedin": "https://in.linkedin.com/in/dr-anita-raja-7ba0b693"
+    }
+  },
+  {
+    "rank": 99,
+    "college_name": "REVA University, Bangalore",
+    "Director / Principal": null,
+    "Vice Chancellor": {
+      "name": "Dr. Sanjay R. Chitnis",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/sanjaychitnis"
+    },
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 100,
+    "college_name": "University of Engineering and Management - [UEM], Jaipur",
+    "Director / Principal": {
+      "name": "Biswajoy Chatterjee",
+      "phone": null,
+      "email": "biswajoy.chatterjee@uem.edu.in",
+      "linkedin": "https://in.linkedin.com/in/biswajoy-chatterjee-uem-6a460914b"
+    },
+    "Vice Chancellor": {
+      "name": "Biswajoy Chatterjee",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/biswajoy-chatterjee-uem-6a460914b"
+    },
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 101,
+    "college_name": "Presidency University, Bangalore",
+    "Director / Principal": null,
+    "Vice Chancellor": {
+      "name": "Dr. Thiruvengadam",
+      "phone": "(033)-40529887",
+      "email": "pro-vicechancellor@presidencyuniversity.in",
+      "linkedin": "https://in.linkedin.com/in/prof-thiruvengadam-s-j-83bb5427"
+    },
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 102,
+    "college_name": "KES Shroff College of Arts and Commerce, Mumbai",
+    "Director / Principal": {
+      "name": "Dr. Lily Bhushan",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/lilybhushan"
+    },
+    "Vice Chancellor": null,
+    "Training Placement Officer": {
+      "name": "Anjali Dixit",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://www.linkedin.com/pub/dir/Anjali/Dixit"
+    }
+  },
+  {
+    "rank": 103,
+    "college_name": "Hans Raj Mahila Maha Vidyalaya - [HRMMV], Jalandhar",
+    "Director / Principal": null,
+    "Vice Chancellor": null,
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 104,
+    "college_name": "Guru Gobind Singh Indraprastha University - [GGSIPU], New Delhi",
+    "Director / Principal": {
+      "name": "Mahesh Verma",
+      "phone": "+91-11-25302104",
+      "email": "vc [AT] ipu.ac.in",
+      "linkedin": "https://in.linkedin.com/in/profdrmaheshverma"
+    },
+    "Vice Chancellor": {
+      "name": "Mahesh Verma",
+      "phone": "+91-11-25302104",
+      "email": "vc@ipu.ac.in",
+      "linkedin": "https://in.linkedin.com/in/profdrmaheshverma"
+    },
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 105,
+    "college_name": "Jyoti Nivas College Autonomous, Bangalore",
+    "Director / Principal": {
+      "name": "Dr Sr Lalitha Thomas",
+      "phone": null,
+      "email": "lalithathomas@jyotinivas.org",
+      "linkedin": null
+    },
+    "Vice Chancellor": null,
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 106,
+    "college_name": "Amity University, Jaipur",
+    "Director / Principal": {
+      "name": "Dr. Sanjeeb Pal",
+      "phone": "+91 9765 900 211",
+      "email": "spal@jpr.amity.edu",
+      "linkedin": "https://in.linkedin.com/in/drsanjeeb"
+    },
+    "Vice Chancellor": {
+      "name": "Prof. (Dr.) Amit Jain",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/prof-dr-amit-jain-65235020"
+    },
+    "Training Placement Officer": {
+      "name": "Dr. Raju Tyagi",
+      "phone": "9837787964",
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/dr-raju-tyagi-amity-university-jaipur-91b5925"
+    }
+  },
+  {
+    "rank": 107,
+    "college_name": "DAV College, Abohar",
+    "Director / Principal": {
+      "name": "Rajesh Kumar Mahajan",
+      "phone": "8146343601",
+      "email": null,
+      "linkedin": null
+    },
+    "Vice Chancellor": null,
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 108,
+    "college_name": "St Wilfred's PG College, Jaipur",
+    "Director / Principal": {
+      "name": "Fareeda Hasani",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/fareeda-hasani-130b6a17b"
+    },
+    "Vice Chancellor": null,
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 109,
+    "college_name": "Indira College of Commerce & Science - [ICCS] Tathawade, Pune",
+    "Director / Principal": {
+      "name": "Dr. Anand Ganpatrao Jumle",
+      "phone": null,
+      "email": null,
+      "linkedin": null
+    },
+    "Vice Chancellor": null,
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 110,
+    "college_name": "DC School of Management and Technology - [DCSMAT] Vagamon, Idukki",
+    "Director / Principal": {
+      "name": "Dr Elizabeth George",
+      "phone": "9744273266",
+      "email": "jayan@dcschool.net",
+      "linkedin": null
+    },
+    "Vice Chancellor": null,
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 111,
+    "college_name": "SAGE University, Indore",
+    "Director / Principal": null,
+    "Vice Chancellor": {
+      "name": "Dr. Ankur Arun Kulkarni",
+      "phone": "7875497839",
+      "email": "vicechancellor@sageuniversity.in",
+      "linkedin": null
+    },
+    "Training Placement Officer": {
+      "name": "Rashika Joshi Gautam",
+      "phone": null,
+      "email": "rashika.gautam@sageuniversity.in",
+      "linkedin": "https://in.linkedin.com/in/rashika-joshi-gautam-0ab73485"
+    }
+  },
+  {
+    "rank": 112,
+    "college_name": "Surana College, Bangalore",
+    "Director / Principal": {
+      "name": "Veena K N",
+      "phone": "080–22446141, 080–26642292",
+      "email": "principal@suranacollege.edu.in",
+      "linkedin": "https://in.linkedin.com/in/veena-k-n-%E0%B2%B5%E0%B3%80%E0%B2%A3%E0%B2%BE-%E0%B2%95%E0%B3%86-%E0%B2%8E%E0%B2%A8%E0%B3%8D%E2%80%8C-abaab318"
+    },
+    "Vice Chancellor": null,
+    "Training Placement Officer": {
+      "name": "Prof. Mini K Abraham",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/dr-mini-k-abraham-91240041"
+    }
+  },
+  {
+    "rank": 113,
+    "college_name": "PES University - [PESU], Bangalore",
+    "Director / Principal": {
+      "name": "Dr. Sridhar K S",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/sridhar-k-s-253a4319b"
+    },
+    "Vice Chancellor": {
+      "name": "Dr. Suryaprasad J",
+      "phone": "8026721983",
+      "email": "surya@pes.edu",
+      "linkedin": null
+    },
+    "Training Placement Officer": {
+      "name": "Venkatesh Kalyanam",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/venkatesh-kalyanam-95986a82"
+    }
+  },
+  {
+    "rank": 114,
+    "college_name": "The Bhopal School of Social Sciences - [BSSS], Bhopal",
+    "Director / Principal": {
+      "name": "Dr. Fr. John P.J.",
+      "phone": "+91 (0755) 2923039",
+      "email": "info@bsssbhopal.edu.in",
+      "linkedin": null
+    },
+    "Vice Chancellor": {
+      "name": "Dr. Sr. Leema Jacob",
+      "phone": "+91 (0755) 2923039",
+      "email": "info@bsssbhopal.edu.in",
+      "linkedin": "https://in.linkedin.com/in/dr-sr-leema-jacob-787617242"
+    },
+    "Training Placement Officer": {
+      "name": "Shikha Malhotra",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/shikha-malhotra-3233028b"
+    }
+  },
+  {
+    "rank": 115,
+    "college_name": "Maharaja Sayajirao University of Baroda - [MSU], Vadodara",
+    "Director / Principal": null,
+    "Vice Chancellor": {
+      "name": "Prof. Bhalchandra Mahadeo Bhanage",
+      "phone": "0265-2795600",
+      "email": "vc@msubaroda.ac.in",
+      "linkedin": "https://in.linkedin.com/in/bhalchandra-bhanage-b2346028"
+    },
+    "Training Placement Officer": {
+      "name": "Ashokkumar M Nakum",
+      "phone": "9426277321",
+      "email": "nakum.ashokkumar-polymed@msubaroda.ac.in",
+      "linkedin": "https://in.linkedin.com/in/ashok-nakum-62695aa7"
+    }
+  },
+  {
+    "rank": 116,
+    "college_name": "Sacred Heart College (Autonomous) - [SHC], Tiruppattur",
+    "Director / Principal": null,
+    "Vice Chancellor": null,
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 117,
+    "college_name": "Marian College Kuttikanam, Peermade",
+    "Director / Principal": {
+      "name": "Ajimon George",
+      "phone": "9446919482",
+      "email": "ajimon.george@",
+      "linkedin": "https://in.linkedin.com/in/ajimongeorge"
+    },
+    "Vice Chancellor": null,
+    "Training Placement Officer": {
+      "name": "Jaison Mathew",
+      "phone": "+91 9497744607",
+      "email": "jaison.mathew@mariancollege.org",
+      "linkedin": null
+    }
+  },
+  {
+    "rank": 118,
+    "college_name": "Chandrabhan Sharma College of Arts, Science & Commerce - [CSC], Mumbai",
+    "Director / Principal": {
+      "name": "Dr. Vaishali Rajput",
+      "phone": null,
+      "email": null,
+      "linkedin": "https://in.linkedin.com/in/dr-vaishali-rajput"
+    },
+    "Vice Chancellor": {
+      "name": "Ravindra Kulkarni",
+      "phone": "7571933481",
+      "email": null,
+      "linkedin": null
+    },
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 119,
+    "college_name": "Kongu Arts and Science College - [KASC], Erode",
+    "Director / Principal": null,
+    "Vice Chancellor": null,
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 120,
+    "college_name": "ICFAI University, Gangtok",
+    "Director / Principal": null,
+    "Vice Chancellor": {
+      "name": "Dr. Jagannath Patnaik",
+      "phone": null,
+      "email": "vc@iusikkim.edu.in",
+      "linkedin": "https://in.linkedin.com/in/dr-jagannath-patnaik-27635965"
+    },
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 121,
+    "college_name": "Siva Sivani Degree College, Hyderabad",
+    "Director / Principal": {
+      "name": "Smt. P. Mamatha",
+      "phone": "9848938811",
+      "email": "principal@ssdc.ac.in",
+      "linkedin": null
+    },
+    "Vice Chancellor": null,
+    "Training Placement Officer": {
+      "name": "Dr. S.V.SURESH RAJU",
+      "phone": "9394007272",
+      "email": "sureshraju1981@gmail.com",
+      "linkedin": "https://www.linkedin.com/in/dr-s-v-suresh-raju-235a7b163"
+    }
+  },
+  {
+    "rank": 122,
+    "college_name": "Christ College Irinjalakuda, Thrissur",
+    "Director / Principal": {
+      "name": "Fr. Dr. Jolly Andrews CMI",
+      "phone": null,
+      "email": null,
+      "linkedin": null
+    },
+    "Vice Chancellor": null,
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 123,
+    "college_name": "Don Bosco Arts and Science College - [DBASC] Angadikadavu, Kannur",
+    "Director / Principal": {
+      "name": "Bro. Shaji Kalavanal",
+      "phone": null,
+      "email": null,
+      "linkedin": null
+    },
+    "Vice Chancellor": null,
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 124,
+    "college_name": "Alliance College of Engineering and Design, Bangalore",
+    "Director / Principal": null,
+    "Vice Chancellor": {
+      "name": "B. Priestly Shan",
+      "phone": "+91 80 4619 9100",
+      "email": "vc@alliance.edu.in",
+      "linkedin": "https://in.linkedin.com/in/priestly-shan-boaz-91a818a"
+    },
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 125,
+    "college_name": "Dayananda Sagar Business Academy - [DSBA], Bangalore",
+    "Director / Principal": {
+      "name": "Dr. Nikitha Sreekantha",
+      "phone": "+91 80 49251548",
+      "email": "enquiry@dsba.edu.in",
+      "linkedin": "https://in.linkedin.com/in/dr-nikitha-sreekantha-1b857458"
+    },
+    "Vice Chancellor": null,
+    "Training Placement Officer": null
+  },
+  {
+    "rank": 126,
+    "college_name": "Hindustan College of Arts and Science - [HICAS], Chennai",
+    "Director / Principal": null,
+    "Vice Chancellor": null,
+    "Training Placement Officer": {
+      "name": "Mr. Pugazhendhi",
+      "phone": null,
+      "email": null,
+      "linkedin": null
+    }
+  },
+  {
+    "college_name": "Vels Institute of Science, Technology & Advanced Studies, Chennai",
+    "Director / Principal": null,
+    "Vice Chancellor": null,
+    "Training Placement Officer": null
+  },
+  {
+    "college_name": "Stani Memorial PG College - [SMPGC], Jaipur",
+    "Director / Principal": null,
+    "Vice Chancellor": null,
+    "Training Placement Officer": null
+  }
+]
